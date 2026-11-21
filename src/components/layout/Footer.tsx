@@ -93,7 +93,7 @@ export const Footer: React.FC = () => {
               </li>
               <li className="flex items-center gap-2">
                 <Sparkles className="h-3.5 w-3.5 text-[#C86D51]" />
-                <span>Colección Familia Amighetti Prieto</span>
+                <span>Colección Familia Babbar Amighetti</span>
               </li>
             </ul>
           </div>

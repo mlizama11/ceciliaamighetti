@@ -285,7 +285,7 @@ export const translations = {
       museumHeader: 'Muestras y Colecciones Públicas'
     },
     inquiries: {
-      tag: 'ARCHIVO Y FAMILIA AMIGHETTI',
+      tag: 'ARCHIVO Y FAMILIA BABBAR AMIGHETTI',
       title: 'Contacto con el Archivo',
       subtitle:
         'El legado de Cecilia Amighetti Prieto es preservado con devoción por su familia en Costa Rica. Para préstamos museográficos, investigación académica, derechos de publicación o consultas sobre su acervo, por favor escríbenos directamente a nuestro correo.',

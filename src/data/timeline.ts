@@ -201,9 +201,9 @@ export const timelineMilestones: TimelineMilestone[] = [
     titleEn: 'Passing & Everlasting Memory',
     titleEs: 'Partida y Perpetuidad en la Cultura Costarricense',
     descEn:
-      'Cecilia passes away in June 2016 at the age of 81. Her artworks remain in major collections including the Polyforum Cultural Siqueiros in Mexico City and private collections across Latin America, preserved with devotion by her family and daughter Liana Babbar Amighetti.',
+      'Passes away on June 20, 2016, at the age of 81. Her work resides in permanent collections such as the Polyforum Cultural Siqueiros in Mexico and in collections across Latin America, lovingly preserved by her family and daughter Liana Babbar Amighetti.',
     descEs:
-      'Fallece en junio de 2016 a los 81 años. Su obra habita en colecciones permanentes como la del Polyforum Cultural Siqueiros en México y en colecciones de América Latina, custodiada con amor por su familia y su hija Liana Babbar Amighetti.',
+      'Fallece el 20 de junio de 2016 a los 81 años. Su obra habita en colecciones permanentes como la del Polyforum Cultural Siqueiros en México y en colecciones de América Latina, custodiada con amor por su familia y su hija Liana Babbar Amighetti.',
     locationEn: 'San José & Mexico City',
     locationEs: 'San José y Ciudad de México',
     tagEn: 'Perpetual Legacy',
