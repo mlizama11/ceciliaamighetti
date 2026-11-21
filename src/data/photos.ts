@@ -180,8 +180,10 @@ export const archivalPhotos: ArchivalPhoto[] = [
   {
     id: 'photo-10',
     image: '/photos/cecilia10.jpg',
-    titleEn: 'Ceremonial White Gown & Chignon',
-    titleEs: 'Elegancia ceremonial en blanco',
+    titleEn:
+      'Wearing a Sari, traditional dress from India, at a formal reception for foreign diplomats',
+    titleEs:
+      'Llevando un sari, traje tradicional de India, en una recepción formal para diplomáticos extranjeros',
     year: 'c. 1962',
     descEn:
       'Ceremonial portrait of young Cecilia in a draped white gown and grand chignon hairstyle during an official academic celebration.',
@@ -236,9 +238,9 @@ export const archivalPhotos: ArchivalPhoto[] = [
     titleEs: 'Alegría compartida en rojo y azul',
     year: 'c. 2002',
     descEn:
-      'Warm candid photo of Cecilia clapping enthusiastically in a red blouse and artisanal blue scarf alongside companions at a joyful gathering.',
+      'Warm candid photo of Cecilia in a red blouse and artisanal blue scarf at a joyful gathering. Alongside her daughter Liana clapping enthusiastically, and their friend Carlos Salazar.',
     descEs:
-      'Fotografía espontánea y cálida de Cecilia aplaudiendo alegremente con blusa roja y chalina azul junto a seres queridos en una mesa de celebración.',
+      'Cálida fotografía de Cecilia con blusa roja y chal azul artesanal en una reunión alegre, junto a su hija Liana aplaudiendo con entusiasmo y su amigo Carlos Salazar.',
     category: 'social',
     aspectRatio: 1129 / 722
   },

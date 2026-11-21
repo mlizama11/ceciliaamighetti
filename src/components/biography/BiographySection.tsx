@@ -214,8 +214,8 @@ export const BiographySection: React.FC<BiographySectionProps> = ({ onOpenArtwor
                 <div className="mt-3 text-center">
                   <p className="font-serif text-xs font-medium text-[#2C221E] dark:text-[#F5EFEB]">
                     {language === 'en'
-                      ? 'Portrait of Francisco "Paco" Amighetti at Age 90 (1997)'
-                      : 'Retrato de Francisco "Paco" Amighetti a sus 90 años (1997)'}
+                      ? 'Portrait of Francisco "Paco" Amighetti at Age 86 (1997)'
+                      : 'Retrato de Francisco "Paco" Amighetti a sus 86 años (1997)'}
                   </p>
                   <p className="text-[11px] text-[#6B5E57] dark:text-[#A89B93]">
                     {language === 'en'

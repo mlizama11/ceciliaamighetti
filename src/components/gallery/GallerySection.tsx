@@ -113,7 +113,7 @@ export const GallerySection: React.FC<GallerySectionProps> = ({ onSelectArtwork 
     >
       <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8">
         {/* Section Header */}
-        <div className="mx-auto mb-14 max-w-3xl text-center">
+        <div className="mx-auto mb-14 max-w-4xl text-center">
           <div className="mb-3 inline-flex items-center gap-2 text-xs font-semibold tracking-widest text-[#9B4A35] uppercase dark:text-[#EDB45D]">
             <Sparkles className="h-3.5 w-3.5" />
             <span>{t.gallery.tag}</span>
@@ -123,6 +123,11 @@ export const GallerySection: React.FC<GallerySectionProps> = ({ onSelectArtwork 
           </h2>
           <p className="mt-4 font-serif text-base leading-relaxed text-[#6B5E57] sm:text-lg dark:text-[#A89B93]">
             {t.gallery.subtitle}
+          </p>
+          <p className="mt-4 font-serif text-base leading-relaxed text-[#6B5E57] dark:text-[#A89B93]">
+            {language === 'en'
+              ? '*Paintings’ photos: Jorge Isaac Martínez Corona'
+              : '*Fotos de las pinturas: Jorge Isaac Martínez Corona'}
           </p>
           <div className="mx-auto mt-6 h-0.5 w-16 bg-[#C86D51]" />
         </div>

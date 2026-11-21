@@ -14,7 +14,7 @@ export const translations = {
       themeDark: 'Evening Studio'
     },
     hero: {
-      birthPassing: 'COSTA RICA · 1934—2016',
+      birthPassing: 'COSTA RICA · July 30, 1934 — June 20, 2016',
       badge: 'MEMORIAL & LEGACY ARCHIVE',
       titleLine1: 'Cecilia',
       titleLine2: 'Amighetti',
@@ -38,13 +38,13 @@ export const translations = {
         'María Cecilia Amighetti Prieto (1934–2016) was not only an extraordinary Costa Rican painter and essayist; she was a cultural bridge, a theatre innovator, and a fearless advocate for human dignity.',
       heritageTitle: 'A Dynasty of Artists & Thinkers',
       heritageText:
-        'Born in Barrio Amón, San José, she was the daughter of two titanic creators: Francisco "Paco" Amighetti, Costa Rica’s Benemérito de la Patria and maestro of woodcut, and Emilia Prieto Tugores, pioneering folklorist, educator, singer, and critical thinker. Growing up immersed in pigments and impassioned debates, Cecilia developed an uncompromising artistic vision—refusing to merely inherit a style, she carved out an iconography of tender irreverence.',
+        'Born in Barrio Amón, San José, she was the daughter of two artistic giants: Francisco "Paco" Amighetti, one of Costa Rica’s best-known painters and Emilia Prieto Tugores, educator, artist, essay-writer, pioneering folklorist, folk-songs singer, and political activist. Both were maestro of xylography (printmaking), and posthumously became Beneméritos de la Patria, the highest honor the State confers.  Growing up immersed in pigments and impassioned debates, Cecilia developed an uncompromising artistic vision—refusing to merely inherit a style, she carved out an iconography of tender irreverence.',
       studiesTitle: 'From San José to Mexico City & Quito',
       studiesText:
-        'After rigorous studies at the University of Costa Rica and acting in historic theatre productions with Ana Poltronieri, she traveled to Ecuador and Mexico. At the prestigious Academia de San Carlos (UNAM) under muralist Francisco Montoya de la Cruz, she honed her mastery of oil, volume, and color, absorbing the chromatic intensity of Latin American folk art.',
+        'At the beginning of her rigorous fine-arts studies at the University of Costa Rica, she travelled to Ecuador as a pupil of some of the best local artists. She then finished her art career in México City at the prestigious Academia de San Carlos (UNAM), where, under muralist Francisco Montoya de la Cruz, she honed her mastery of oil, volume, and color, absorbing the chromatic intensity of Latin American folk art. As a student, she also received music and acting lessons and participated in remarkable theatre productions with well-known Costa Rican actors, like Ana Poltronieri.',
       activismTitle: 'The Courageous Activist at the COF',
       activismText:
-        'Cecilia’s art was inseparable from her humanism. As Executive Director of the Centro de Orientación Familiar (COF) during the 1970s, she spearheaded the historic and controversial introduction of sexual education into Costa Rica’s official curriculum, championing women’s reproductive autonomy and family rights long before it was socially accepted.',
+        'Cecilia’s art was inseparable from her humanism. As Executive Director of the Centro de Orientación Familiar (COF) during the 1970s, she spearheaded the historic and controversial introduction of sexual education at elementary and high-school level into Costa Rica’s official curriculum, championing women’s reproductive autonomy and family rights long before it was socially accepted. In 2007 she was recognized as one of Costa Rica´s most influential women by INAMU (Costa Rican Women´s Institute), and received several recognitions, including her portrait printed in a postal stamp. ',
       themesTitle: 'Signature Visual Languages',
       themesText:
         'Her mature oeuvre spans the celebrated "Los Amantes" series—where stylized couples merge over domestic floral wallpaper—to street vendors rendered with royal dignity, to serene meditations where death is not a grim specter, but a gentle companion dancing along the shore.',
@@ -54,14 +54,14 @@ export const translations = {
       tag: 'THE COMPLETE RETROSPECTIVE',
       title: 'The Artwork Archive',
       subtitle:
-        'Explore 36 original paintings preserved from her studio: from the intimacy of "Los Amantes" to vibrant street vendor cycles and philosophical fables.',
+        'Explore 36 original paintings preserved from her studio: from the intimacy of "The lovers" to vibrant street scenes from “People of Mexico”, intimate portraits, landscapes, still life, and philosophical fables.*',
       searchPlaceholder: 'Search by title, medium, keyword, or year...',
       filterAll: 'All Works',
       filterAmantes: 'The Lovers Series',
       filterFabulas: 'Fables & Mortality',
-      filterGente: 'People of the Americas',
-      filterRetratos: 'Intimate Portraits',
-      filterPaisajes: 'Costa Rican Landscapes',
+      filterGente: 'People of Mexico',
+      filterRetratos: 'Poor María',
+      filterPaisajes: 'Landscapes',
       filterBodegones: 'Still Lifes & Studies',
       sortNewest: 'Chronological (Latest First)',
       sortOldest: 'Chronological (Earliest First)',
@@ -171,7 +171,7 @@ export const translations = {
       themeDark: 'Taller Nocturno'
     },
     hero: {
-      birthPassing: 'COSTA RICA · 1934—2016',
+      birthPassing: 'COSTA RICA · 30 de julio de 1934 — 20 de junio de 2016',
       badge: 'ARCHIVO MEMORIAL Y LEGADO ARTÍSTICO',
       titleLine1: 'Cecilia',
       titleLine2: 'Amighetti',
@@ -195,13 +195,13 @@ export const translations = {
         'María Cecilia Amighetti Prieto (1934–2016) fue una eminente pintora, ensayista, pionera del teatro costarricense y defensora inclaudicable de la dignidad y los derechos humanos.',
       heritageTitle: 'Hija de una Dinastía de Creadores',
       heritageText:
-        'Nacida en el Barrio Amón de San José, creció entre pinceles y debates apasionados. Fue hija de dos pilares de la identidad cultural costarricense: Francisco "Paco" Amighetti, Benemérito de la Patria y maestro del grabado, y Emilia Prieto Tugores, multifacética intelectual, folklorista, educadora y cantante. Cecilia jamás se conformó con ser eco de sus progenitores: construyó un lenguaje plástico dotado de ironía afectuosa y una sensibilidad vibrante.',
+        'Nacida en el Barrio Amón de San José, fue hija de dos gigantes del arte: Francisco "Paco" Amighetti, uno de los pintores más reconocidos de Costa Rica, y Emilia Prieto Tugores, educadora, artista, ensayista, folclorista pionera, cantante de canciones populares y activista política. Ambos fueron maestros de la xilografía y post mortem se convirtieron en Beneméritos de la Patria, el máximo honor que otorga el Estado. Crecer entre pigmentos y debates apasionados forjó en Cecilia una visión artística intransigente: rehusó heredar un estilo y construyó una iconografía de irreverencia tierna.',
       studiesTitle: 'De San José a Ciudad de México y Quito',
       studiesText:
-        'Tras formarse en la Facultad de Bellas Artes de la Universidad de Costa Rica y participar en el teatro junto a Ana Poltronieri y Jean Moulart, viajó a Ecuador y México. En la histórica Academia de San Carlos (UNAM), como discípula del muralista Francisco Montoya de la Cruz, asimiló el dominio del óleo, la escala humana y la paleta cálida que distinguiría toda su trayectoria.',
+        'Al iniciar sus rigurosos estudios de Bellas Artes en la Universidad de Costa Rica, viajó a Ecuador como alumna de destacados artistas locales. Culminó su formación en la Academia de San Carlos (UNAM) de Ciudad de México, donde, bajo la tutela del muralista Francisco Montoya de la Cruz, perfeccionó su dominio del óleo, el volumen y el color, absorbiendo la intensidad cromática del arte popular latinoamericano. Como estudiante, también recibió clases de música y actuación, participando en notables producciones teatrales con reconocidos actores costarricenses como Ana Poltronieri.',
       activismTitle: 'Valentía Social al Frente del COF',
       activismText:
-        'Su compromiso artístico caminó de la mano con la justicia social. Como Directora Ejecutiva del Centro de Orientación Familiar (COF) en los años setenta, impulsó con coraje la incorporación de la educación sexual en los programas escolares de Costa Rica, defendiendo el derecho a la salud reproductiva y la igualdad de las mujeres en una época de profundos tabúes.',
+        'El arte de Cecilia fue inseparable de su humanismo. Como directora ejecutiva del Centro de Orientación Familiar (COF) durante la década de 1970, lideró la histórica y polémica introducción de la educación sexual en el currículo oficial costarricense a nivel primario y secundario, defendiendo la autonomía reproductiva de las mujeres y los derechos familiares mucho antes de que fueran socialmente aceptados. En 2007 fue reconocida como una de las mujeres más influyentes de Costa Rica por el INAMU (Instituto Nacional de las Mujeres), y recibió varios reconocimientos, incluyendo su retrato impreso en un sello postal.',
       themesTitle: 'Sus Universos Plásticos',
       themesText:
         'Su producción madura transita con maestría desde la célebre serie «Los Amantes» —donde siluetas estilizadas se abrazan sobre papel tapiz doméstico— hasta la dignidad solar de sus vendedoras callejeras, y lienzos donde la muerte deja de ser espanto para convertirse en compañera de danza frente al mar.',
@@ -216,9 +216,9 @@ export const translations = {
       filterAll: 'Todas las Obras',
       filterAmantes: 'Serie Los Amantes',
       filterFabulas: 'Fábulas y Trascendencia',
-      filterGente: 'Gente de Nuestra América',
-      filterRetratos: 'Retratos Íntimos',
-      filterPaisajes: 'Paisajes Costarricenses',
+      filterGente: 'Gente de México',
+      filterRetratos: 'Pobre María',
+      filterPaisajes: 'Paisajes',
       filterBodegones: 'Bodegones y Estudios',
       sortNewest: 'Cronológico (Más reciente)',
       sortOldest: 'Cronológico (Más antiguo)',
