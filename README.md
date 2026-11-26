@@ -28,6 +28,7 @@ The site is a client-rendered single-page application. Its content and media are
 | Icons                | Lucide React                                                         |
 | Social sharing       | `react-share`                                                        |
 | Build and type-check | Vite and TypeScript project build (`tsc -b`)                         |
+| Development support  | Google Antigravity and other AI coding agents                        |
 
 Dependency versions are declared in `package.json` and resolved in `package-lock.json`. The project has `dev`, `build`, `preview`, `format`, and `format:check` scripts; no test or lint script is configured.
 
