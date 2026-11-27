@@ -106,7 +106,7 @@ export const Footer: React.FC = () => {
             <p className="flex flex-wrap items-center justify-center gap-x-1 gap-y-1 text-center md:justify-start md:text-left">
               {language === 'en' ? 'Created by ' : 'Creado por '}
               <a
-                href="https://www.linkedin.com/in/mauriciolizama/"
+                href="https://www.mlizama.eu"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-[#EDB45D] transition-colors hover:text-white"
