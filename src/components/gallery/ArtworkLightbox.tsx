@@ -9,25 +9,11 @@ import {
   RotateCcw,
   Sparkles,
   Send,
-  Share2,
   Maximize2
 } from 'lucide-react';
-import {
-  BlueskyIcon,
-  BlueskyShareButton,
-  EmailIcon,
-  EmailShareButton,
-  FacebookIcon,
-  FacebookShareButton,
-  LinkedinIcon,
-  LinkedinShareButton,
-  TelegramIcon,
-  TelegramShareButton,
-  WhatsappIcon,
-  WhatsappShareButton
-} from 'react-share';
 import { Artwork } from '../../types';
 import { useLanguage } from '../../context/LanguageContext';
+import { ShareButton } from '../common/ShareButton';
 
 interface ArtworkLightboxProps {
   artwork: Artwork | null;
@@ -49,7 +35,6 @@ export const ArtworkLightbox: React.FC<ArtworkLightboxProps> = ({
   const [panOffset, setPanOffset] = useState({ x: 0, y: 0 });
   const [isDragging, setIsDragging] = useState(false);
   const dragStartRef = useRef({ x: 0, y: 0 });
-  const [isShareMenuOpen, setIsShareMenuOpen] = useState(false);
 
   // Reset zoom on artwork change
   useEffect(() => {
@@ -143,62 +128,7 @@ export const ArtworkLightbox: React.FC<ArtworkLightboxProps> = ({
         >
           {/* Top Bar on Mobile & Controls Bar */}
           <div className="absolute top-4 right-4 z-30 flex items-center gap-2">
-            <div className="relative">
-              <button
-                onClick={() => setIsShareMenuOpen((isOpen) => !isOpen)}
-                className="cursor-pointer rounded-full bg-[#EFE9DC]/90 p-2.5 text-[#2C221E] shadow-sm transition-all hover:bg-[#C86D51] hover:text-white dark:bg-[#2C221E]/90 dark:text-[#F5EFEB]"
-                title={t.lightbox.shareBtn}
-                aria-label={t.lightbox.shareBtn}
-                aria-expanded={isShareMenuOpen}
-                aria-haspopup="true"
-              >
-                <Share2 className="h-4 w-4" />
-              </button>
-              {isShareMenuOpen && (
-                <div className="absolute top-full right-0 mt-2 grid w-44 grid-cols-3 gap-3 rounded-xl border border-[#2C221E]/10 bg-[#F7F3EB] p-3 shadow-xl dark:border-white/10 dark:bg-[#201916]">
-                  <EmailShareButton
-                    url={shareUrl}
-                    subject={shareTitle}
-                    body={shareTitle}
-                    aria-label="Share by email"
-                    title="Email"
-                  >
-                    <EmailIcon size={32} round />
-                  </EmailShareButton>
-                  <FacebookShareButton url={shareUrl} aria-label="Share on Facebook">
-                    <FacebookIcon size={32} round />
-                  </FacebookShareButton>
-                  <WhatsappShareButton
-                    url={shareUrl}
-                    title={shareTitle}
-                    aria-label="Share on WhatsApp"
-                  >
-                    <WhatsappIcon size={32} round />
-                  </WhatsappShareButton>
-                  <LinkedinShareButton
-                    url={shareUrl}
-                    title={shareTitle}
-                    aria-label="Share on LinkedIn"
-                  >
-                    <LinkedinIcon size={32} round />
-                  </LinkedinShareButton>
-                  <BlueskyShareButton
-                    url={shareUrl}
-                    title={shareTitle}
-                    aria-label="Share on Bluesky"
-                  >
-                    <BlueskyIcon size={32} round />
-                  </BlueskyShareButton>
-                  <TelegramShareButton
-                    url={shareUrl}
-                    title={shareTitle}
-                    aria-label="Share on Telegram"
-                  >
-                    <TelegramIcon size={32} round />
-                  </TelegramShareButton>
-                </div>
-              )}
-            </div>
+            <ShareButton url={shareUrl} title={shareTitle} label={t.lightbox.shareBtn} />
             <button
               onClick={onClose}
               className="cursor-pointer rounded-full bg-[#EFE9DC]/90 p-2.5 text-[#2C221E] shadow-sm transition-all hover:bg-[#C86D51] hover:text-white dark:bg-[#2C221E]/90 dark:text-[#F5EFEB]"

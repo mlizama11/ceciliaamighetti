@@ -18,37 +18,66 @@ const escapeHtml = (value: string) =>
     return entities[character];
   });
 
+const getSiteOrigin = (configuredSiteUrl?: string) => {
+  if (!configuredSiteUrl) {
+    throw new Error(
+      'VITE_SITE_URL is required to generate share pages. Set it to the canonical site origin, such as https://example.com.'
+    );
+  }
+
+  let siteUrl: URL;
+  try {
+    siteUrl = new URL(configuredSiteUrl);
+  } catch {
+    throw new Error('VITE_SITE_URL must be an absolute http(s) URL.');
+  }
+
+  if (
+    !['http:', 'https:'].includes(siteUrl.protocol) ||
+    siteUrl.pathname !== '/' ||
+    siteUrl.search ||
+    siteUrl.hash ||
+    (siteUrl.protocol === 'http:' && !['localhost', '127.0.0.1', '::1'].includes(siteUrl.hostname))
+  ) {
+    throw new Error(
+      'VITE_SITE_URL must be an HTTPS site origin (HTTP is allowed for localhost), such as https://example.com.'
+    );
+  }
+
+  return siteUrl.origin;
+};
+
 const artworkSharePages = (configuredSiteUrl?: string): Plugin => ({
   name: 'artwork-share-pages',
   apply: 'build',
+  transformIndexHtml(html) {
+    const siteOrigin = getSiteOrigin(configuredSiteUrl);
+    const pageUrl = new URL('/', siteOrigin).href;
+    const imageUrl = new URL('/artworks/IMG_9364-preview.webp', siteOrigin).href;
+    const title = 'Cecilia Amighetti Prieto (1934–2016) — Legado y Memorial Artístico';
+    const description =
+      'Cecilia Amighetti Prieto (1934–2016) — Memorial y legado artístico de la pintora costarricense. Archivo de obras, biografía y exposiciones.';
+    const imageAlt = 'Autorretrato (c. 1978) · Cecilia Amighetti';
+
+    return html.replace(
+      '</head>',
+      `    <meta property="og:type" content="website" />
+    <meta property="og:url" content="${escapeHtml(pageUrl)}" />
+    <meta property="og:title" content="${escapeHtml(title)}" />
+    <meta property="og:description" content="${escapeHtml(description)}" />
+    <meta property="og:image" content="${escapeHtml(imageUrl)}" />
+    <meta property="og:image:alt" content="${escapeHtml(imageAlt)}" />
+    <meta property="og:image:type" content="image/webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="${escapeHtml(title)}" />
+    <meta name="twitter:description" content="${escapeHtml(description)}" />
+    <meta name="twitter:image" content="${escapeHtml(imageUrl)}" />
+    <meta name="twitter:image:alt" content="${escapeHtml(imageAlt)}" />
+  </head>`
+    );
+  },
   generateBundle() {
-    if (!configuredSiteUrl) {
-      throw new Error(
-        'VITE_SITE_URL is required to generate artwork share pages. Set it to the canonical site origin, such as https://example.com.'
-      );
-    }
-
-    let siteUrl: URL;
-    try {
-      siteUrl = new URL(configuredSiteUrl);
-    } catch {
-      throw new Error('VITE_SITE_URL must be an absolute http(s) URL.');
-    }
-
-    if (
-      !['http:', 'https:'].includes(siteUrl.protocol) ||
-      siteUrl.pathname !== '/' ||
-      siteUrl.search ||
-      siteUrl.hash ||
-      (siteUrl.protocol === 'http:' &&
-        !['localhost', '127.0.0.1', '::1'].includes(siteUrl.hostname))
-    ) {
-      throw new Error(
-        'VITE_SITE_URL must be an HTTPS site origin (HTTP is allowed for localhost), such as https://example.com.'
-      );
-    }
-
-    const siteOrigin = siteUrl.origin;
+    const siteOrigin = getSiteOrigin(configuredSiteUrl);
 
     for (const artwork of artworks) {
       const artworkPath = `/share/${encodeURIComponent(artwork.id)}/`;

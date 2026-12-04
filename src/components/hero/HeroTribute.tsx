@@ -2,6 +2,7 @@ import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'motion/react';
 import { ArrowDown, Sparkles, Compass } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
+import { ShareButton } from '../common/ShareButton';
 
 interface HeroTributeProps {
   onOpenArtworkModal?: (artworkId: string) => void;
@@ -19,6 +20,11 @@ export const HeroTribute: React.FC<HeroTributeProps> = ({ onOpenArtworkModal }) 
   const artY = useTransform(scrollYProgress, [0, 1], [0, 60]);
   const textY = useTransform(scrollYProgress, [0, 1], [0, 30]);
   const opacity = useTransform(scrollYProgress, [0, 0.85], [1, 0.2]);
+  const shareUrl = new URL('/', import.meta.env.VITE_SITE_URL || window.location.origin).href;
+  const shareTitle =
+    language === 'en'
+      ? 'Cecilia Amighetti Prieto — Memorial & Legacy Archive'
+      : 'Cecilia Amighetti Prieto — Archivo Memorial y Legado';
 
   const handleScrollToGallery = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
@@ -117,6 +123,8 @@ export const HeroTribute: React.FC<HeroTributeProps> = ({ onOpenArtworkModal }) 
               >
                 <span>{t.hero.ctaSecondary}</span>
               </a>
+
+              <ShareButton url={shareUrl} title={shareTitle} label={t.hero.shareBtn} showLabel />
             </motion.div>
 
             {/* Quick Studio Tags */}

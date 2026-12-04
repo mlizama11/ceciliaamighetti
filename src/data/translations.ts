@@ -23,6 +23,7 @@ export const translations = {
         'Step into her sun-drenched sanctuary: an intimate Costa Rican studio where the ordinary tenderly opens into the impossible, the sensual, and the eternal.',
       ctaPrimary: 'Explore the Collection',
       ctaSecondary: 'Read Her Story',
+      shareBtn: 'Share This Page',
       featuredPaintingTag: 'FEATURED MASTERPIECE',
       featuredPaintingTitle: 'Girl Dancing with Death (1993)',
       featuredPaintingDesc:
@@ -180,6 +181,7 @@ export const translations = {
         'Adéntrate en su luminoso taller: un refugio íntimo donde lo cotidiano se abre con dulzura hacia lo surreal, lo sensual y lo imperecedero.',
       ctaPrimary: 'Explorar la Colección',
       ctaSecondary: 'Conocer su Historia',
+      shareBtn: 'Compartir esta página',
       featuredPaintingTag: 'OBRA EMBLEMÁTICA',
       featuredPaintingTitle: 'Niña bailando con la muerte (1993)',
       featuredPaintingDesc:
