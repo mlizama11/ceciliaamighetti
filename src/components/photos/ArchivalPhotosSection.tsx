@@ -106,7 +106,7 @@ export const ArchivalPhotosSection: React.FC = () => {
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8">
         {/* Section Header */}
-        <div className="mx-auto mb-14 max-w-3xl text-center">
+        <div className="mx-auto mb-14 max-w-4xl text-center">
           <div className="mb-3 inline-flex items-center gap-2 text-xs font-semibold tracking-widest text-[#9B4A35] uppercase dark:text-[#EDB45D]">
             <Camera className="h-3.5 w-3.5" />
             <span>
